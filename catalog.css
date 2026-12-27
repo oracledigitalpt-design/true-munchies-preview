@@ -1,0 +1,77 @@
+:root { --ink:#2c1c15; --brand:#7f2c24; --paper:#fffefb; --body:"DM Sans",Arial,sans-serif; --display:"Bodoni Moda",Georgia,serif; }
+body { margin:0; color:var(--ink); background:var(--paper)!important; font-family:var(--body); }
+header { display:flex!important; justify-content:space-between!important; align-items:center!important; }
+header .catalog-home { display:flex; align-items:center; gap:clamp(10px,2.4vw,36px); }
+header .catalog-wordmark { font:700 italic clamp(28px,4vw,48px)/.8 var(--display); letter-spacing:-.08em; color:var(--brand); text-decoration:none; }
+header #replay { font:500 .85rem var(--body)!important; color:var(--ink)!important; padding:0; }
+header .catalog-visit { color:var(--ink); font-size:.86rem; text-decoration:none; }
+header .catalog-home a:hover,header #replay:hover { text-decoration:underline; text-underline-offset:5px; }
+#stage { background:var(--paper)!important; min-height:0; }
+#word { color:#997e6b!important; font-family:var(--display)!important; font-style:italic; font-size:clamp(42px,11vw,170px)!important; line-height:.97!important; letter-spacing:-.084em!important; text-transform:none!important; text-align:center; text-wrap:balance; white-space:normal!important; width:min(88vw,1400px)!important; }
+#name { color:var(--brand); font-family:var(--display)!important; font-weight:700; font-size:clamp(27px,3vw,54px)!important; letter-spacing:-.072em!important; line-height:1!important; }
+#stage p { line-height:1.55; }
+#stage .craft { color:#6f5748; }
+#price { font-family:var(--display)!important; color:var(--ink); font-variant-numeric:lining-nums; }
+#photo { filter:drop-shadow(0 22px 22px #3f271e35)!important; }
+#add { background:var(--brand)!important; color:#fff9ed!important; border:0!important; border-radius:0!important; }
+.qty button { min-width:40px; min-height:40px; background:none!important; border:0!important; border-radius:0!important; }
+footer { align-items:center; }
+.catalog-note { color:#705b4d; text-align:center; font-size:.73rem; margin:0; }
+dialog { background:var(--paper); color:var(--ink); }
+button:focus-visible,a:focus-visible { outline:2px solid var(--brand); outline-offset:3px; }
+@media(max-width:760px) {
+  header .catalog-visit { display:none; }
+  #word { font-size:clamp(42px,12vw,86px)!important; }
+  #name { font-size:clamp(25px,6.6vw,42px)!important; }
+  #stage p { line-height:1.37; }
+  .catalog-note { font-size:.64rem; }
+}
+
+/* REV03 — unboxed editorial purchase action */
+#word{color:#2c1c15!important;font-style:normal;font-weight:700;font-size:clamp(42px,11vw,155px)!important}
+#add{background:transparent!important;color:var(--brand)!important;padding:12px 0!important;text-decoration:underline;text-underline-offset:6px;min-height:44px}
+#add:after{content:none!important}
+.pizza-stage #photo{width:112%;max-width:none;filter:drop-shadow(0 20px 17px #3f271e28)!important}
+@media(max-width:760px){#word{font-size:clamp(38px,11vw,76px)!important}.pizza-stage{height:45dvh}.pizza-stage #photo{width:106%;max-height:calc(45dvh - 38px)}#add{font-size:18px}}
+
+/* True Munchies · warm-paper catalog and integrated business information. */
+:root{--ink:#39241e;--brand:#703c34;--paper:#fffbf4;--display:Fraunces,Georgia,serif}
+header .catalog-wordmark{font-style:normal;font-weight:800;letter-spacing:-.086em;white-space:nowrap}
+#word{color:var(--ink)!important;font-size:clamp(44px,9vw,142px)!important;letter-spacing:-.085em!important}
+#name{font-weight:680;letter-spacing:-.065em!important}
+#stage .craft{color:#5d5c3c}
+#stage .pizza-stage #photo{filter:drop-shadow(0 18px 17px #44291c29)!important}
+.shop-info{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px 36px;
+  max-width:min(1100px,88vw);margin:26px auto 0;padding:24px 0 max(32px,env(safe-area-inset-bottom));
+  color:#63473f;line-height:1.55;border-top:1px solid #613b3021;font-size:.85rem;
+}
+.shop-info p{margin:0}
+.shop-info .shop-brand{font:800 clamp(29px,4vw,47px)/.95 var(--display);letter-spacing:-.085em;color:var(--brand);margin:0 0 8px}
+.shop-links{display:flex;flex-wrap:wrap;justify-content:flex-end;align-content:center;gap:12px 22px}
+.shop-links a{color:inherit;text-underline-offset:4px}
+.shop-note{grid-column:1/-1;color:#765a51;font-size:.74rem}
+@media(max-width:760px){
+  header .catalog-home{gap:12px}
+  header .catalog-wordmark{font-size:clamp(23px,6.6vw,35px)}
+  header #replay{font-size:.73rem!important}
+  #word{font-size:clamp(40px,10.75vw,76px)!important}
+  .shop-info{grid-template-columns:1fr;gap:16px;margin-top:16px}
+  .shop-links{justify-content:flex-start;gap:12px 18px}
+}
+
+/* Center the draggable photograph above its navigation row. */
+#stage .pizza-stage{display:block;position:relative;min-width:0;height:clamp(280px,62dvh,660px);padding:0}
+#stage .pizza-stage #photo{
+  position:absolute;display:block;top:0;left:-6%;width:112%;height:calc(100% - 44px);
+  max-height:none;object-position:center;transform:none!important;
+}
+#stage .pizza-stage #photo[hidden]{display:none}
+#stage .edge-arrow{top:auto;bottom:0}
+@media(min-width:701px) and (max-width:950px){
+  #stage{grid-template-columns:minmax(0,24fr) minmax(0,52fr) minmax(0,24fr)}
+}
+@media(max-width:700px){
+  #stage .pizza-stage{height:clamp(270px,42dvh,440px)}
+  #stage .pizza-stage #photo{width:100%;left:0}
+}
